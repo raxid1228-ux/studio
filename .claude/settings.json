@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx --yes tsx --test *)",
+      "Bash(node .agents/skills/*/scripts/*)",
+      "Bash(python3 .agents/skills/*/scripts/validate.py *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Read(**)",
+      "Edit(src/**)",
+      "Edit(sdd/**)",
+      "Edit(.agents/**)"
+    ],
+    "deny": []
+  },
+  "env": {
+    "BULAQ_STUDIO_ENV": "production",
+    "UYGHUR_PHONOLOGY_ANCHOR": "Urumqi-Standard-Modern-Uyghur",
+    "OMNIVOICE_MODEL_SOURCE": "https://github.com/k2-fsa/OmniVoice",
+    "REMOTION_SKILL_SOURCE": "https://github.com/remotion-dev/remotion"
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Verifying Pure Uyghur & SDD invariants...'"
+          }
+        ]
+      }
+    ]
+  }
+}

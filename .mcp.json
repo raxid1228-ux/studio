@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "bulaq-omnivoice-server": {
+      "command": "node",
+      "args": [".agents/skills/omnivoice-cloning/scripts/convert.js", "--mcp"],
+      "env": {
+        "OMNIVOICE_REPO": "https://github.com/k2-fsa/OmniVoice",
+        "SAMPLE_RATE": "24000",
+        "DEFAULT_LOCALE": "ug-CN"
+      }
+    },
+    "bulaq-uyghur-dubbing-server": {
+      "command": "node",
+      "args": [".agents/skills/uyghur-video-dubbing/scripts/dub_video.mjs", "--mcp"],
+      "env": {
+        "FFMPEG_SUBTITLE_FONT": "Noto Sans Arabic",
+        "ATEMPO_MIN": "1.0",
+        "ATEMPO_MAX": "1.45"
+      }
+    },
+    "bulaq-remotion-server": {
+      "command": "node",
+      "args": [".agents/skills/remotion-video-production/scripts/convert.js", "--mcp"],
+      "env": {
+        "REMOTION_REPO": "https://github.com/remotion-dev/remotion",
+        "DEFAULT_FPS": "30"
+      }
+    }
+  }
+}

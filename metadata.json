@@ -1,0 +1,6 @@
+{
+  "name": "Bulaq Studio — AI Agent Media & Uyghur Dubbing Workstation",
+  "description": "بۇلاق ستودىيەسى (Bulaq Studio) — Agent ئارقىلىق ئىشلەيدىغان ئۇيغۇرچە-ئەرەبچە ئاۋاز ھاسىل قىلىش، OmniVoice ئاۋاز كىلونلاش، ۋىدىيو تەرجىمە قىلىش ۋە Remotion ۋىدىيو ئىشلەپچىقىرىش يۇقىرى دەرىجىلىك ستودىيە قۇرالى.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

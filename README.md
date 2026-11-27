@@ -1,11 +1,10 @@
-<div align="center">
+# بۇلاق ستودىيەسى (Bulaq Studio) — AI Agent Media & Uyghur Dubbing Workstation
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**بۇلاق ستودىيەسى (Bulaq Studio)** بولسا AI Agent قۇرۇلمىسى ۋە Spec-Driven Development (`sdd/`) ئۆلچىمى ئاساسىدا ياسالغان يۇقىرى دەرىجىلىك ئۇيغۇرچە-ئەرەبچە ئاۋاز ھاسىل قىلىش، `k2-fsa/OmniVoice` ئاۋاز كىلونلاش، كۆپ تىللىق ۋىدىيو تەرجىمە قىلىپ ئۇيغۇرچە ئاۋاز بېرىش ۋە `Remotion` ئارقىلىق ھەر خىل تىپتىكى ۋىدىيولارنى ئىشلەپچىقىرىش ستودىيەسىدۇر.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## يادرولۇق ئىقتىدارلىرى:
+1. **ئاۋاز ھاسىل قىلىش (`uyghur-arabic-tts`):** تېكىستنى ئاپتوماتىك تىل پەرقلەندۈرگۈچ ئارقىلىق ئۆلچەملىك راۋان ئۇيغۇرچە (`ئۈرۈمچى ئۆلچەملىك تەلەپپۇزى`) ياكى ئەرەبچە (`الفصحى المعاصرة`) ئاۋازغا ئايلاندۇرۇش.
+2. **ئاۋاز كىلونلاش (`omnivoice-cloning`):** `https://github.com/k2-fsa/OmniVoice` مودېل قۇرۇلمىسى ئارقىلىق بېرىلگەن ئاۋاز ئەۋرىشكىسىنى كىلونلاپ، ھەرقانداق ئۇيغۇرچە ياكى ئەرەبچە تېكىستنى شۇ ئاۋازدا راۋان ئوقۇش.
+3. **ۋىدىيو تەرجىمە ۋە دۇبلىياژ (`uyghur-video-dubbing`):** ھەرقانداق تىلدىكى ۋىدىيونى ساپ ئۇيغۇر تىلىغا (`13–15 ھەرپ/سېكۇنت`) تەرجىمە قىلىپ، ئاستىغا RTL `Noto Sans Arabic` ئۇيغۇرچە تېكىست چىقىرىش ۋە `OmniVoice` + `Gemini 3.8 Flash TTS` ئارقىلىق Single-Call Batch ئاۋاز بىرىكتۈرۈش.
+4. **Remotion ۋىدىيو ئىشلەپچىقىرىش (`remotion-video-production`):** `https://github.com/remotion-dev/remotion` Skill بويىچە ھەر خىل تىپتىكى ۋىدىيولارنى كادر ئېنىقلىقىدا ئىشلەپچىقىرىش.
+5. **Agent قۇرۇلمىسى ۋە SDD مەركىزى:** `.agents/skills/*`, `.claude/*`, `.gemini/*`, `sdd/prd.md`, `sdd/spec.md`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, `.mcp.json` ھۆججەتلىرىنى بىۋاسىتە تەكشۈرۈش ۋە تولۇق ZIP قىلىپ چۈشۈرۈش.

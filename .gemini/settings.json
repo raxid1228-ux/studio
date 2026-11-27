@@ -1,0 +1,21 @@
+{
+  "project": "bulaq-studio",
+  "defaultModel": "gemini-4-hydrogen",
+  "ttsModel": "gemini-3.8-flash-tts",
+  "liteTtsModel": "gemini-3.8-flash-lite-tts",
+  "apiVersion": "v1beta",
+  "skillsDirectory": ".agents/skills",
+  "sddDirectory": "sdd",
+  "languageDefaults": {
+    "uyghur": {
+      "locale": "ug-CN",
+      "phonologyAnchor": "ئۈرۈمچى ئۆلچەملىك ئۇيغۇر تىلى تەلەپپۇزى",
+      "maxCharsPerSecond": 15,
+      "atempoRange": [1.0, 1.45]
+    },
+    "arabic": {
+      "locale": "ar-SA",
+      "phonologyAnchor": "الفصحى المعاصرة الواضحة"
+    }
+  }
+}
